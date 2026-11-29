@@ -1,6 +1,164 @@
 {
  "posts": [
   {
+   "id": "2126993335286108459",
+   "created_at": "2026-11-29T10:55:03.000Z",
+   "text": "@SydneyyNelsonn @VnmeseMarkbui @G_Man_Crypto @ParallelGateway @MidnightNtwrk @midnightfdn 😂 no comment",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "SydneyyNelsonn"
+    },
+    {
+     "type": "reply",
+     "author": "VnmeseMarkbui"
+    },
+    {
+     "type": "reply",
+     "author": "G_Man_Crypto"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2126993335286108459",
+   "lang": "fr",
+   "mentions": [
+    "SydneyyNelsonn",
+    "VnmeseMarkbui",
+    "G_Man_Crypto",
+    "ParallelGateway",
+    "MidnightNtwrk",
+    "midnightfdn"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 16,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-11-29T13:16:17.470Z",
+   "class": {
+    "midnight": true,
+    "score": 6,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk",
+     "@midnightfdn"
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2126671337767010626",
+   "created_at": "2026-11-28T13:35:33.000Z",
+   "text": "@MeltMeMore @vidor_solflare @MidnightNtwrk Solana already active with Midnight, was announced during token2049",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "MeltMeMore"
+    },
+    {
+     "type": "reply",
+     "author": "vidor_solflare"
+    },
+    {
+     "type": "reply",
+     "author": "MidnightNtwrk"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2126671337767010626",
+   "lang": "en",
+   "mentions": [
+    "MeltMeMore",
+    "vidor_solflare",
+    "MidnightNtwrk"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 21,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-11-29T13:16:17.470Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk"
+    ],
+    "themes": [
+     "amplify"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2126665442572079522",
+   "created_at": "2026-11-28T13:12:07.000Z",
+   "text": "@MeltMeMore @morganschofield Yeah man 💪🏽 will activate Midnight in South Africa as well",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "MeltMeMore"
+    },
+    {
+     "type": "reply",
+     "author": "morganschofield"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2126665442572079522",
+   "lang": "en",
+   "mentions": [
+    "MeltMeMore",
+    "morganschofield"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 12,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-11-29T13:16:17.470Z",
+   "class": {
+    "midnight": true,
+    "score": 2,
+    "confidence": "low",
+    "review": true,
+    "reasons": [
+     "\"midnight\""
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": true
+   }
+  },
+  {
    "id": "2126657897598001457",
    "created_at": "2026-11-28T12:42:08.000Z",
    "text": "@Checker1crypto @MidnightNtwrk @midnightfdn @SebastienGllmt @QuantusNetwork What is the point of this post I am not understanding what you are trying to say or imply here?",
@@ -32,9 +190,9 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 7,
-    "likes": 1,
-    "replies": 0,
+    "impressions": 67,
+    "likes": 2,
+    "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "bookmarks": 0
@@ -76,7 +234,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 48,
+    "impressions": 58,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -124,7 +282,7 @@
     "impressions": 6,
     "likes": 0,
     "replies": 0,
-    "reposts": 54,
+    "reposts": 71,
     "quotes": 0,
     "bookmarks": 0
    },
@@ -175,7 +333,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 21,
+    "impressions": 24,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -230,7 +388,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 18,
+    "impressions": 20,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -285,7 +443,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 30,
+    "impressions": 32,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -455,7 +613,7 @@
     "https://x.com/Jinx_MJ_K/status/2125494194005565588/photo/1"
    ],
    "metrics": {
-    "impressions": 38,
+    "impressions": 39,
     "likes": 1,
     "replies": 1,
     "reposts": 0,
@@ -688,7 +846,7 @@
     "https://midnight.network/brand-hub"
    ],
    "metrics": {
-    "impressions": 932,
+    "impressions": 961,
     "likes": 30,
     "replies": 6,
     "reposts": 8,
@@ -816,7 +974,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 827,
+    "impressions": 832,
     "likes": 9,
     "replies": 2,
     "reposts": 0,
@@ -861,7 +1019,7 @@
     "http://passport.vin"
    ],
    "metrics": {
-    "impressions": 1295,
+    "impressions": 1322,
     "likes": 26,
     "replies": 3,
     "reposts": 3,
@@ -1269,7 +1427,7 @@
     "https://midnight.network/nightforce"
    ],
    "metrics": {
-    "impressions": 417,
+    "impressions": 423,
     "likes": 26,
     "replies": 7,
     "reposts": 5,
@@ -1316,7 +1474,7 @@
     "https://twitter.com/i/status/2123827291465613704"
    ],
    "metrics": {
-    "impressions": 341,
+    "impressions": 343,
     "likes": 14,
     "replies": 0,
     "reposts": 1,
@@ -1640,7 +1798,7 @@
     "https://discord.gg/midnightnetwork"
    ],
    "metrics": {
-    "impressions": 1220,
+    "impressions": 1276,
     "likes": 33,
     "replies": 5,
     "reposts": 11,
@@ -2006,7 +2164,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 1010,
+    "impressions": 1023,
     "likes": 43,
     "replies": 8,
     "reposts": 3,
@@ -2065,7 +2223,7 @@
     "https://x.com/Jinx_MJ_K/status/2122850673989652662/photo/1"
    ],
    "metrics": {
-    "impressions": 59,
+    "impressions": 60,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -2111,7 +2269,7 @@
     "impressions": 3,
     "likes": 0,
     "replies": 0,
-    "reposts": 268,
+    "reposts": 270,
     "quotes": 0,
     "bookmarks": 0
    },
@@ -2157,7 +2315,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 89,
+    "impressions": 90,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -2262,7 +2420,7 @@
     "impressions": 7,
     "likes": 0,
     "replies": 0,
-    "reposts": 201,
+    "reposts": 202,
     "quotes": 0,
     "bookmarks": 0
    },
@@ -2454,7 +2612,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 92,
+    "impressions": 93,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -2535,7 +2693,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 818,
+    "impressions": 831,
     "likes": 9,
     "replies": 4,
     "reposts": 0,
@@ -2630,7 +2788,7 @@
     "https://midnight.network/brand-hub"
    ],
    "metrics": {
-    "impressions": 127,
+    "impressions": 131,
     "likes": 3,
     "replies": 3,
     "reposts": 0,
@@ -2722,7 +2880,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 112,
+    "impressions": 114,
     "likes": 7,
     "replies": 2,
     "reposts": 0,
@@ -2769,7 +2927,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 74,
+    "impressions": 83,
     "likes": 4,
     "replies": 0,
     "reposts": 0,
@@ -2857,7 +3015,7 @@
     "https://twitter.com/MidnightNtwrk/status/2120879542302573015"
    ],
    "metrics": {
-    "impressions": 768,
+    "impressions": 770,
     "likes": 34,
     "replies": 1,
     "reposts": 3,
@@ -3269,7 +3427,7 @@
     "https://mj-jinx.github.io/cardano-midnight-starter-kit/?v=2"
    ],
    "metrics": {
-    "impressions": 1461,
+    "impressions": 1475,
     "likes": 41,
     "replies": 6,
     "reposts": 7,
@@ -3432,7 +3590,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 84,
+    "impressions": 87,
     "likes": 3,
     "replies": 1,
     "reposts": 0,
@@ -3536,7 +3694,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 160,
+    "impressions": 161,
     "likes": 4,
     "replies": 2,
     "reposts": 0,
@@ -3798,7 +3956,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 60,
+    "impressions": 62,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -3847,7 +4005,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 238,
+    "impressions": 240,
     "likes": 2,
     "replies": 1,
     "reposts": 0,
@@ -3904,7 +4062,7 @@
     "https://eprint.iacr.org/2018/1132"
    ],
    "metrics": {
-    "impressions": 651,
+    "impressions": 652,
     "likes": 14,
     "replies": 4,
     "reposts": 3,
@@ -3951,7 +4109,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 20,
+    "impressions": 21,
     "likes": 2,
     "replies": 0,
     "reposts": 0,
@@ -3999,7 +4157,7 @@
     "https://dev.to/tosinwebdev/build-a-privacy-preserving-voting-dapp-on-midnight-513m"
    ],
    "metrics": {
-    "impressions": 679,
+    "impressions": 683,
     "likes": 21,
     "replies": 1,
     "reposts": 4,
@@ -4301,7 +4459,7 @@
     "https://midnight.network/blog/nightmode-enables-cross-chain-privacy"
    ],
    "metrics": {
-    "impressions": 1289,
+    "impressions": 1292,
     "likes": 18,
     "replies": 2,
     "reposts": 2,
@@ -4557,7 +4715,7 @@
     "https://midnight.network/blog/sig-network-partners-to-bring-privacy-to-applications-on-ethereum"
    ],
    "metrics": {
-    "impressions": 2317,
+    "impressions": 2321,
     "likes": 84,
     "replies": 3,
     "reposts": 16,
@@ -4668,7 +4826,7 @@
     "https://eprint.iacr.org/2018/1132"
    ],
    "metrics": {
-    "impressions": 872,
+    "impressions": 873,
     "likes": 50,
     "replies": 2,
     "reposts": 10,
@@ -5007,7 +5165,7 @@
     "https://github.com/MJ-Jinx/cardano-midnight-starter-kit"
    ],
    "metrics": {
-    "impressions": 3217,
+    "impressions": 3223,
     "likes": 38,
     "replies": 4,
     "reposts": 8,
@@ -32690,49 +32848,6 @@
    }
   },
   {
-   "id": "2048730213337772396",
-   "created_at": "2026-04-27T11:45:21.000Z",
-   "text": "The real world version\nNow make it digital.\n\nMidnight uses this same idea to let you prove things about yourself on the blockchain — without revealing your personal data.\n\nAge. Income. Citizenship. Credit score.\nProved. Never shown.\n\nSource: https://t.co/pcVAtPY1sh\n\n4/10",
-   "kind": "thread",
-   "refs": [
-    {
-     "type": "thread",
-     "author": "Jinx_MJ_K"
-    }
-   ],
-   "url": "https://x.com/Jinx_MJ_K/status/2048730213337772396",
-   "lang": "en",
-   "mentions": [],
-   "hashtags": [],
-   "cashtags": [],
-   "urls": [
-    "https://docs.midnight.network/blog/web3-intro-what-are-zkps"
-   ],
-   "metrics": {
-    "impressions": 25,
-    "likes": 3,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "bookmarks": 0
-   },
-   "source": "api",
-   "first_seen": "2026-11-11T05:31:20.918Z",
-   "class": {
-    "midnight": true,
-    "score": 3,
-    "confidence": "high",
-    "review": false,
-    "reasons": [
-     "midnight.network"
-    ],
-    "themes": [
-     "general"
-    ],
-    "local": false
-   }
-  },
-  {
    "id": "2048730216907092241",
    "created_at": "2026-04-27T11:45:21.000Z",
    "text": "The three rules of ZK\nEvery ZK proof follows three rules:\n\n- Completeness — if it's true, you can prove it\n- Soundness — if it's false, you can't fake it\n- Zero-knowledge — the verifier learns nothing except \"yes, it's true\"\n\nThree rules. Thousands of use cases. One Midnight network.\n\n5/10",
@@ -32772,6 +32887,49 @@
     "themes": [
      "build",
      "education"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2048730213337772396",
+   "created_at": "2026-04-27T11:45:21.000Z",
+   "text": "The real world version\nNow make it digital.\n\nMidnight uses this same idea to let you prove things about yourself on the blockchain — without revealing your personal data.\n\nAge. Income. Citizenship. Credit score.\nProved. Never shown.\n\nSource: https://t.co/pcVAtPY1sh\n\n4/10",
+   "kind": "thread",
+   "refs": [
+    {
+     "type": "thread",
+     "author": "Jinx_MJ_K"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2048730213337772396",
+   "lang": "en",
+   "mentions": [],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [
+    "https://docs.midnight.network/blog/web3-intro-what-are-zkps"
+   ],
+   "metrics": {
+    "impressions": 25,
+    "likes": 3,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-11-11T05:31:20.918Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "midnight.network"
+    ],
+    "themes": [
+     "general"
     ],
     "local": false
    }
@@ -46884,14 +47042,14 @@
    "kind": "thread"
   },
   {
-   "id": "2121237715886972980",
-   "created_at": "2026-11-13T13:44:16.000Z",
-   "kind": "reply"
-  },
-  {
    "id": "2121237712921649398",
    "created_at": "2026-11-13T13:44:16.000Z",
    "kind": "quote"
+  },
+  {
+   "id": "2121237715886972980",
+   "created_at": "2026-11-13T13:44:16.000Z",
+   "kind": "reply"
   },
   {
    "id": "2121149962990076011",
@@ -56339,12 +56497,12 @@
    "kind": "reply"
   },
   {
-   "id": "2051283303081337323",
+   "id": "2051283306449371342",
    "created_at": "2026-05-04T12:50:25.000Z",
    "kind": "thread"
   },
   {
-   "id": "2051283306449371342",
+   "id": "2051283303081337323",
    "created_at": "2026-05-04T12:50:25.000Z",
    "kind": "thread"
   },
@@ -56354,14 +56512,14 @@
    "kind": "thread"
   },
   {
-   "id": "2051283294290067723",
-   "created_at": "2026-05-04T12:50:23.000Z",
-   "kind": "quote"
-  },
-  {
    "id": "2051283296865423534",
    "created_at": "2026-05-04T12:50:23.000Z",
    "kind": "thread"
+  },
+  {
+   "id": "2051283294290067723",
+   "created_at": "2026-05-04T12:50:23.000Z",
+   "kind": "quote"
   },
   {
    "id": "2051237795289833891",
@@ -58354,12 +58512,12 @@
    "kind": "thread"
   },
   {
-   "id": "2044755866927440289",
+   "id": "2044755870794522756",
    "created_at": "2026-04-16T12:32:43.000Z",
    "kind": "thread"
   },
   {
-   "id": "2044755870794522756",
+   "id": "2044755866927440289",
    "created_at": "2026-04-16T12:32:43.000Z",
    "kind": "thread"
   },
@@ -63514,12 +63672,12 @@
    "kind": "reply"
   },
   {
-   "id": "2032447391614566431",
+   "id": "2032447388670107837",
    "created_at": "2026-03-13T13:23:13.000Z",
    "kind": "reply"
   },
   {
-   "id": "2032447388670107837",
+   "id": "2032447391614566431",
    "created_at": "2026-03-13T13:23:13.000Z",
    "kind": "reply"
   },
@@ -64634,12 +64792,12 @@
    "kind": "thread"
   },
   {
-   "id": "2031588704276578374",
+   "id": "2031588701890060746",
    "created_at": "2026-03-11T04:31:06.000Z",
    "kind": "thread"
   },
   {
-   "id": "2031588701890060746",
+   "id": "2031588704276578374",
    "created_at": "2026-03-11T04:31:06.000Z",
    "kind": "thread"
   },
@@ -67929,12 +68087,12 @@
    "kind": "reply"
   },
   {
-   "id": "2030078376212639866",
+   "id": "2030078375277252936",
    "created_at": "2026-03-07T00:29:36.000Z",
    "kind": "reply"
   },
   {
-   "id": "2030078375277252936",
+   "id": "2030078376212639866",
    "created_at": "2026-03-07T00:29:36.000Z",
    "kind": "reply"
   },
@@ -78854,14 +79012,14 @@
    "kind": "reply"
   },
   {
-   "id": "1976592151145296314",
-   "created_at": "2025-10-10T10:14:26.000Z",
-   "kind": "reply"
-  },
-  {
    "id": "1976592149417169150",
    "created_at": "2025-10-10T10:14:26.000Z",
    "kind": "repost"
+  },
+  {
+   "id": "1976592151145296314",
+   "created_at": "2025-10-10T10:14:26.000Z",
+   "kind": "reply"
   },
   {
    "id": "1976570462965735751",
@@ -83859,14 +84017,14 @@
    "kind": "reply"
   },
   {
-   "id": "1942909157641797788",
-   "created_at": "2025-07-09T11:30:15.000Z",
-   "kind": "quote"
-  },
-  {
    "id": "1942909156605780293",
    "created_at": "2025-07-09T11:30:15.000Z",
    "kind": "repost"
+  },
+  {
+   "id": "1942909157641797788",
+   "created_at": "2025-07-09T11:30:15.000Z",
+   "kind": "quote"
   },
   {
    "id": "1942907001794699712",
@@ -95084,12 +95242,12 @@
    "kind": "reply"
   },
   {
-   "id": "1885325357483778514",
+   "id": "1885325357420806402",
    "created_at": "2025-01-31T13:52:47.000Z",
    "kind": "reply"
   },
   {
-   "id": "1885325357420806402",
+   "id": "1885325357483778514",
    "created_at": "2025-01-31T13:52:47.000Z",
    "kind": "reply"
   },
