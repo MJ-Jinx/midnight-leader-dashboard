@@ -1,6 +1,438 @@
 {
  "posts": [
   {
+   "id": "2128280515182821391",
+   "created_at": "2026-12-03T00:09:51.000Z",
+   "text": "@MidnightIntern_ @MidnightNtwrk I heard @F_ZK_Now will do this live on the 15th",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "MidnightIntern_"
+    },
+    {
+     "type": "reply",
+     "author": "MidnightNtwrk"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2128280515182821391",
+   "lang": "en",
+   "mentions": [
+    "MidnightIntern_",
+    "MidnightNtwrk",
+    "F_ZK_Now"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 22,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-03T03:44:14.522Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk"
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2128273345808662866",
+   "created_at": "2026-12-02T23:41:21.000Z",
+   "text": "@corroonian @MidnightNtwrk 🙏🏽",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "corroonian"
+    },
+    {
+     "type": "reply",
+     "author": "MidnightNtwrk"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2128273345808662866",
+   "lang": "qme",
+   "mentions": [
+    "corroonian",
+    "MidnightNtwrk"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 21,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-03T03:44:14.522Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk"
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2128147633864905099",
+   "created_at": "2026-12-02T15:21:49.000Z",
+   "text": "@G_Man_Crypto @midnightfdn 🫰🏽",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "G_Man_Crypto"
+    },
+    {
+     "type": "reply",
+     "author": "midnightfdn"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2128147633864905099",
+   "lang": "qme",
+   "mentions": [
+    "G_Man_Crypto",
+    "midnightfdn"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 4,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-03T03:44:14.522Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightfdn"
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2128144885194899888",
+   "created_at": "2026-12-02T15:10:54.000Z",
+   "text": "Who else is looking forward to the first ever @MidnightNtwrk Nightforce Ambassadors Awards show? https://t.co/LIocTPqx6r",
+   "kind": "quote",
+   "refs": [
+    {
+     "type": "quote",
+     "author": "MidnightNtwrk"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2128144885194899888",
+   "lang": "en",
+   "mentions": [
+    "MidnightNtwrk"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [
+    "https://twitter.com/MidnightNtwrk/status/2128117716972171763"
+   ],
+   "metrics": {
+    "impressions": 383,
+    "likes": 33,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 1
+   },
+   "source": "api",
+   "first_seen": "2026-12-03T03:44:14.522Z",
+   "class": {
+    "midnight": true,
+    "score": 6,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk",
+     "nightforce"
+    ],
+    "themes": [
+     "amplify"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2128136703219216670",
+   "created_at": "2026-12-02T14:38:23.000Z",
+   "text": "@yellowpantherx @G_Man_Crypto @MidnightNtwrk Was cool to see you at our booth and awesome coverage",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "yellowpantherx"
+    },
+    {
+     "type": "reply",
+     "author": "G_Man_Crypto"
+    },
+    {
+     "type": "reply",
+     "author": "MidnightNtwrk"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2128136703219216670",
+   "lang": "en",
+   "mentions": [
+    "yellowpantherx",
+    "G_Man_Crypto",
+    "MidnightNtwrk"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 28,
+    "likes": 2,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-03T03:44:14.522Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk"
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2128120228563595600",
+   "created_at": "2026-12-02T13:32:55.000Z",
+   "text": "@MidnightNtwrk I am looking forward to this!",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "MidnightNtwrk"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2128120228563595600",
+   "lang": "en",
+   "mentions": [
+    "MidnightNtwrk"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 89,
+    "likes": 4,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-03T03:44:14.522Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk"
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2128104026432819377",
+   "created_at": "2026-12-02T12:28:32.000Z",
+   "text": "@G_Man_Crypto @midnightfdn It was great to work with you all for a few days IRL",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "G_Man_Crypto"
+    },
+    {
+     "type": "reply",
+     "author": "midnightfdn"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2128104026432819377",
+   "lang": "en",
+   "mentions": [
+    "G_Man_Crypto",
+    "midnightfdn"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 40,
+    "likes": 2,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-03T03:44:14.522Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightfdn"
+    ],
+    "themes": [
+     "events"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2128061510320898465",
+   "created_at": "2026-12-02T09:39:36.000Z",
+   "text": "@blockfrost_io @txpipe_tools @DemeterRun Thanks I just emailed you from Noctis Zone email. 🙏",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "blockfrost_io"
+    },
+    {
+     "type": "reply",
+     "author": "txpipe_tools"
+    },
+    {
+     "type": "reply",
+     "author": "DemeterRun"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2128061510320898465",
+   "lang": "en",
+   "mentions": [
+    "blockfrost_io",
+    "txpipe_tools",
+    "DemeterRun"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 19,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-03T03:44:14.522Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "noctis"
+    ],
+    "themes": [
+     "build"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2127982613692633478",
+   "created_at": "2026-12-02T04:26:05.000Z",
+   "text": "@MidnightNtwrk was at @binance week in Bangkok this past weekend\n\nMyself and a few of the Team and Ambassadors had some very good engagement and conversations with the Binance Ecosystem \n\nI do believe that there is great opportunity for community growth within the Asian region\n\nThanks to @midnightfdn and Nightforce team for this opportunity \n\nRemember the place to be is in Discord https://t.co/wqqLpOY6yr\n\nOne Team, One Dream",
+   "kind": "original",
+   "refs": [],
+   "url": "https://x.com/Jinx_MJ_K/status/2127982613692633478",
+   "lang": "en",
+   "mentions": [
+    "MidnightNtwrk",
+    "binance",
+    "midnightfdn"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [
+    "https://discord.gg/JtAqZnEBcP"
+   ],
+   "metrics": {
+    "impressions": 1935,
+    "likes": 71,
+    "replies": 7,
+    "reposts": 11,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-03T03:44:14.522Z",
+   "class": {
+    "midnight": true,
+    "score": 9,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk",
+     "@midnightfdn",
+     "nightforce"
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": false
+   }
+  },
+  {
    "id": "2127577603481776375",
    "created_at": "2026-12-01T01:36:43.000Z",
    "text": "@alexchain79 @MidnightNtwrk @VINPassport @midnightfdn @IOHK_Charles Thanks Alex, just the start of course",
@@ -32,7 +464,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 28,
+    "impressions": 33,
     "likes": 2,
     "replies": 0,
     "reposts": 0,
@@ -52,51 +484,6 @@
     ],
     "themes": [
      "general"
-    ],
-    "local": false
-   }
-  },
-  {
-   "id": "2127297144629661916",
-   "created_at": "2026-11-30T07:02:17.000Z",
-   "text": "RT @Jinx_MJ_K: This marks my first Mainnet Deployment on @MidnightNtwrk and it is for @VINPassport \n\nIt might not be a sexy product but it…",
-   "kind": "repost",
-   "refs": [
-    {
-     "type": "repost",
-     "author": "Jinx_MJ_K"
-    }
-   ],
-   "url": "https://x.com/Jinx_MJ_K/status/2127297144629661916",
-   "lang": "en",
-   "mentions": [
-    "Jinx_MJ_K",
-    "MidnightNtwrk",
-    "VINPassport"
-   ],
-   "hashtags": [],
-   "cashtags": [],
-   "urls": [],
-   "metrics": {
-    "impressions": 0,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 6,
-    "quotes": 0,
-    "bookmarks": 0
-   },
-   "source": "api",
-   "first_seen": "2026-11-30T15:16:22.333Z",
-   "class": {
-    "midnight": true,
-    "score": 3,
-    "confidence": "high",
-    "review": false,
-    "reasons": [
-     "@midnightntwrk"
-    ],
-    "themes": [
-     "amplify"
     ],
     "local": false
    }
@@ -299,10 +686,10 @@
     "https://twitter.com/VINPassport/status/2127080435322884468"
    ],
    "metrics": {
-    "impressions": 2714,
+    "impressions": 2821,
     "likes": 45,
     "replies": 10,
-    "reposts": 6,
+    "reposts": 5,
     "quotes": 2,
     "bookmarks": 3
    },
@@ -356,7 +743,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 44,
+    "impressions": 45,
     "likes": 2,
     "replies": 0,
     "reposts": 0,
@@ -711,7 +1098,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 22,
+    "impressions": 23,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -33171,6 +33558,49 @@
    }
   },
   {
+   "id": "2048730213337772396",
+   "created_at": "2026-04-27T11:45:21.000Z",
+   "text": "The real world version\nNow make it digital.\n\nMidnight uses this same idea to let you prove things about yourself on the blockchain — without revealing your personal data.\n\nAge. Income. Citizenship. Credit score.\nProved. Never shown.\n\nSource: https://t.co/pcVAtPY1sh\n\n4/10",
+   "kind": "thread",
+   "refs": [
+    {
+     "type": "thread",
+     "author": "Jinx_MJ_K"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2048730213337772396",
+   "lang": "en",
+   "mentions": [],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [
+    "https://docs.midnight.network/blog/web3-intro-what-are-zkps"
+   ],
+   "metrics": {
+    "impressions": 25,
+    "likes": 3,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-11-11T05:31:20.918Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "midnight.network"
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": false
+   }
+  },
+  {
    "id": "2048730216907092241",
    "created_at": "2026-04-27T11:45:21.000Z",
    "text": "The three rules of ZK\nEvery ZK proof follows three rules:\n\n- Completeness — if it's true, you can prove it\n- Soundness — if it's false, you can't fake it\n- Zero-knowledge — the verifier learns nothing except \"yes, it's true\"\n\nThree rules. Thousands of use cases. One Midnight network.\n\n5/10",
@@ -33210,49 +33640,6 @@
     "themes": [
      "build",
      "education"
-    ],
-    "local": false
-   }
-  },
-  {
-   "id": "2048730213337772396",
-   "created_at": "2026-04-27T11:45:21.000Z",
-   "text": "The real world version\nNow make it digital.\n\nMidnight uses this same idea to let you prove things about yourself on the blockchain — without revealing your personal data.\n\nAge. Income. Citizenship. Credit score.\nProved. Never shown.\n\nSource: https://t.co/pcVAtPY1sh\n\n4/10",
-   "kind": "thread",
-   "refs": [
-    {
-     "type": "thread",
-     "author": "Jinx_MJ_K"
-    }
-   ],
-   "url": "https://x.com/Jinx_MJ_K/status/2048730213337772396",
-   "lang": "en",
-   "mentions": [],
-   "hashtags": [],
-   "cashtags": [],
-   "urls": [
-    "https://docs.midnight.network/blog/web3-intro-what-are-zkps"
-   ],
-   "metrics": {
-    "impressions": 25,
-    "likes": 3,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "bookmarks": 0
-   },
-   "source": "api",
-   "first_seen": "2026-11-11T05:31:20.918Z",
-   "class": {
-    "midnight": true,
-    "score": 3,
-    "confidence": "high",
-    "review": false,
-    "reasons": [
-     "midnight.network"
-    ],
-    "themes": [
-     "general"
     ],
     "local": false
    }
@@ -47080,6 +47467,76 @@
  ],
  "other": [
   {
+   "id": "2128330933946490951",
+   "created_at": "2026-12-03T03:30:11.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128327503249088799",
+   "created_at": "2026-12-03T03:16:33.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128327299108135054",
+   "created_at": "2026-12-03T03:15:45.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128326801361707110",
+   "created_at": "2026-12-03T03:13:46.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128291433950093795",
+   "created_at": "2026-12-03T00:53:14.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128288297986498834",
+   "created_at": "2026-12-03T00:40:46.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128287926605992184",
+   "created_at": "2026-12-03T00:39:18.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128129152712859821",
+   "created_at": "2026-12-02T14:08:23.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128071079591895362",
+   "created_at": "2026-12-02T10:17:37.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128064561618326000",
+   "created_at": "2026-12-02T09:51:43.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128045315756548110",
+   "created_at": "2026-12-02T08:35:15.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2128044829078917235",
+   "created_at": "2026-12-02T08:33:19.000Z",
+   "kind": "thread"
+  },
+  {
+   "id": "2127922991808037081",
+   "created_at": "2026-12-02T00:29:10.000Z",
+   "kind": "reply"
+  },
+  {
+   "id": "2127921761547436113",
+   "created_at": "2026-12-02T00:24:17.000Z",
+   "kind": "reply"
+  },
+  {
    "id": "2127835451109322946",
    "created_at": "2026-12-01T18:41:19.000Z",
    "kind": "reply"
@@ -47405,14 +47862,14 @@
    "kind": "thread"
   },
   {
-   "id": "2121237712921649398",
-   "created_at": "2026-11-13T13:44:16.000Z",
-   "kind": "quote"
-  },
-  {
    "id": "2121237715886972980",
    "created_at": "2026-11-13T13:44:16.000Z",
    "kind": "reply"
+  },
+  {
+   "id": "2121237712921649398",
+   "created_at": "2026-11-13T13:44:16.000Z",
+   "kind": "quote"
   },
   {
    "id": "2121149962990076011",
@@ -56860,12 +57317,12 @@
    "kind": "reply"
   },
   {
-   "id": "2051283306449371342",
+   "id": "2051283303081337323",
    "created_at": "2026-05-04T12:50:25.000Z",
    "kind": "thread"
   },
   {
-   "id": "2051283303081337323",
+   "id": "2051283306449371342",
    "created_at": "2026-05-04T12:50:25.000Z",
    "kind": "thread"
   },
@@ -56875,14 +57332,14 @@
    "kind": "thread"
   },
   {
-   "id": "2051283296865423534",
-   "created_at": "2026-05-04T12:50:23.000Z",
-   "kind": "thread"
-  },
-  {
    "id": "2051283294290067723",
    "created_at": "2026-05-04T12:50:23.000Z",
    "kind": "quote"
+  },
+  {
+   "id": "2051283296865423534",
+   "created_at": "2026-05-04T12:50:23.000Z",
+   "kind": "thread"
   },
   {
    "id": "2051237795289833891",
@@ -58875,12 +59332,12 @@
    "kind": "thread"
   },
   {
-   "id": "2044755870794522756",
+   "id": "2044755866927440289",
    "created_at": "2026-04-16T12:32:43.000Z",
    "kind": "thread"
   },
   {
-   "id": "2044755866927440289",
+   "id": "2044755870794522756",
    "created_at": "2026-04-16T12:32:43.000Z",
    "kind": "thread"
   },
@@ -64035,12 +64492,12 @@
    "kind": "reply"
   },
   {
-   "id": "2032447388670107837",
+   "id": "2032447391614566431",
    "created_at": "2026-03-13T13:23:13.000Z",
    "kind": "reply"
   },
   {
-   "id": "2032447391614566431",
+   "id": "2032447388670107837",
    "created_at": "2026-03-13T13:23:13.000Z",
    "kind": "reply"
   },
@@ -65155,12 +65612,12 @@
    "kind": "thread"
   },
   {
-   "id": "2031588701890060746",
+   "id": "2031588704276578374",
    "created_at": "2026-03-11T04:31:06.000Z",
    "kind": "thread"
   },
   {
-   "id": "2031588704276578374",
+   "id": "2031588701890060746",
    "created_at": "2026-03-11T04:31:06.000Z",
    "kind": "thread"
   },
@@ -68450,12 +68907,12 @@
    "kind": "reply"
   },
   {
-   "id": "2030078375277252936",
+   "id": "2030078376212639866",
    "created_at": "2026-03-07T00:29:36.000Z",
    "kind": "reply"
   },
   {
-   "id": "2030078376212639866",
+   "id": "2030078375277252936",
    "created_at": "2026-03-07T00:29:36.000Z",
    "kind": "reply"
   },
@@ -79375,14 +79832,14 @@
    "kind": "reply"
   },
   {
-   "id": "1976592149417169150",
-   "created_at": "2025-10-10T10:14:26.000Z",
-   "kind": "repost"
-  },
-  {
    "id": "1976592151145296314",
    "created_at": "2025-10-10T10:14:26.000Z",
    "kind": "reply"
+  },
+  {
+   "id": "1976592149417169150",
+   "created_at": "2025-10-10T10:14:26.000Z",
+   "kind": "repost"
   },
   {
    "id": "1976570462965735751",
@@ -84380,14 +84837,14 @@
    "kind": "reply"
   },
   {
-   "id": "1942909156605780293",
-   "created_at": "2025-07-09T11:30:15.000Z",
-   "kind": "repost"
-  },
-  {
    "id": "1942909157641797788",
    "created_at": "2025-07-09T11:30:15.000Z",
    "kind": "quote"
+  },
+  {
+   "id": "1942909156605780293",
+   "created_at": "2025-07-09T11:30:15.000Z",
+   "kind": "repost"
   },
   {
    "id": "1942907001794699712",
@@ -95605,12 +96062,12 @@
    "kind": "reply"
   },
   {
-   "id": "1885325357420806402",
+   "id": "1885325357483778514",
    "created_at": "2025-01-31T13:52:47.000Z",
    "kind": "reply"
   },
   {
-   "id": "1885325357483778514",
+   "id": "1885325357420806402",
    "created_at": "2025-01-31T13:52:47.000Z",
    "kind": "reply"
   },
