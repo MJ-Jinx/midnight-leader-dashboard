@@ -97,8 +97,12 @@
    "midnight": 11
   },
   "2026-12-03": {
-   "total": 2,
-   "midnight": 0
+   "total": 55,
+   "midnight": 38
+  },
+  "2026-12-04": {
+   "total": 6,
+   "midnight": 6
   }
  }
 }
