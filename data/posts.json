@@ -1,6 +1,157 @@
 {
  "posts": [
   {
+   "id": "2137381829359583302",
+   "created_at": "2026-12-28T02:55:13.000Z",
+   "text": "@AdaBrooksie @MidnightNtwrk @Sig_Network I take offence when someone post things that aren't true.\n\nAnd you know this.\n\nYou have been posting a lot of misinformation about midnight I am just correcting your statements.",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "AdaBrooksie"
+    },
+    {
+     "type": "reply",
+     "author": "MidnightNtwrk"
+    },
+    {
+     "type": "reply",
+     "author": "Sig_Network"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2137381829359583302",
+   "lang": "en",
+   "mentions": [
+    "AdaBrooksie",
+    "MidnightNtwrk",
+    "Sig_Network"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 41,
+    "likes": 0,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-28T12:58:29.596Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk"
+    ],
+    "themes": [
+     "general"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2137375957300527105",
+   "created_at": "2026-12-28T02:31:53.000Z",
+   "text": "@AdaBrooksie @MidnightNtwrk @Sig_Network So you do not want the value of it being a partner chain to Cardano then? By this question that is what you want.",
+   "kind": "reply",
+   "refs": [
+    {
+     "type": "reply",
+     "author": "AdaBrooksie"
+    },
+    {
+     "type": "reply",
+     "author": "MidnightNtwrk"
+    },
+    {
+     "type": "reply",
+     "author": "Sig_Network"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2137375957300527105",
+   "lang": "en",
+   "mentions": [
+    "AdaBrooksie",
+    "MidnightNtwrk",
+    "Sig_Network"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 52,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-28T12:58:29.596Z",
+   "class": {
+    "midnight": true,
+    "score": 4,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk",
+     "partner chain"
+    ],
+    "themes": [
+     "partnerships"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2137344756028252424",
+   "created_at": "2026-12-28T00:27:54.000Z",
+   "text": "Please get your facts straight.\n\n1. @MidnightNtwrk is its own Chain (Layer 1)\n2. The bidirectional bridge is not done yet.\n3. NIGHT will be able to move to and from Cardano.\n4. Midnight is bigger than just Cardano and with @Sig_Network Nightmode that fact will scale fast.\n5. Mainnet is not even live for a year so not sure why everyone wants stuff rushed.\n\nNot everything is about price goes up as that has been your concern for a long time and how projects make money.\n\nThe amount of work that is currently being done with Midnight Passport, Nightstream and Starstream is massive and takes time.",
+   "kind": "thread",
+   "refs": [
+    {
+     "type": "thread",
+     "author": "Jinx_MJ_K"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2137344756028252424",
+   "lang": "en",
+   "mentions": [
+    "MidnightNtwrk",
+    "Sig_Network"
+   ],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [],
+   "metrics": {
+    "impressions": 171,
+    "likes": 6,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-12-28T12:58:29.596Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "@midnightntwrk"
+    ],
+    "themes": [
+     "amplify"
+    ],
+    "local": false
+   }
+  },
+  {
    "id": "2136261127726403595",
    "created_at": "2026-12-25T00:41:57.000Z",
    "text": "@cryptomas45 @MidnightNtwrk @Cardano 😂 that animation slaps man",
@@ -175,7 +326,7 @@
     "https://x.com/Cardano_Prime/status/2134333208393302514?5F=Q4DFfMevXrk0Dncs7HM"
    ],
    "metrics": {
-    "impressions": 3601,
+    "impressions": 3633,
     "likes": 54,
     "replies": 9,
     "reposts": 11,
@@ -234,7 +385,7 @@
    "cashtags": [],
    "urls": [],
    "metrics": {
-    "impressions": 78,
+    "impressions": 79,
     "likes": 3,
     "replies": 0,
     "reposts": 0,
@@ -36380,49 +36531,6 @@
    }
   },
   {
-   "id": "2048730213337772396",
-   "created_at": "2026-04-27T11:45:21.000Z",
-   "text": "The real world version\nNow make it digital.\n\nMidnight uses this same idea to let you prove things about yourself on the blockchain — without revealing your personal data.\n\nAge. Income. Citizenship. Credit score.\nProved. Never shown.\n\nSource: https://t.co/pcVAtPY1sh\n\n4/10",
-   "kind": "thread",
-   "refs": [
-    {
-     "type": "thread",
-     "author": "Jinx_MJ_K"
-    }
-   ],
-   "url": "https://x.com/Jinx_MJ_K/status/2048730213337772396",
-   "lang": "en",
-   "mentions": [],
-   "hashtags": [],
-   "cashtags": [],
-   "urls": [
-    "https://docs.midnight.network/blog/web3-intro-what-are-zkps"
-   ],
-   "metrics": {
-    "impressions": 25,
-    "likes": 3,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "bookmarks": 0
-   },
-   "source": "api",
-   "first_seen": "2026-11-11T05:31:20.918Z",
-   "class": {
-    "midnight": true,
-    "score": 3,
-    "confidence": "high",
-    "review": false,
-    "reasons": [
-     "midnight.network"
-    ],
-    "themes": [
-     "general"
-    ],
-    "local": false
-   }
-  },
-  {
    "id": "2048730216907092241",
    "created_at": "2026-04-27T11:45:21.000Z",
    "text": "The three rules of ZK\nEvery ZK proof follows three rules:\n\n- Completeness — if it's true, you can prove it\n- Soundness — if it's false, you can't fake it\n- Zero-knowledge — the verifier learns nothing except \"yes, it's true\"\n\nThree rules. Thousands of use cases. One Midnight network.\n\n5/10",
@@ -36462,6 +36570,49 @@
     "themes": [
      "build",
      "education"
+    ],
+    "local": false
+   }
+  },
+  {
+   "id": "2048730213337772396",
+   "created_at": "2026-04-27T11:45:21.000Z",
+   "text": "The real world version\nNow make it digital.\n\nMidnight uses this same idea to let you prove things about yourself on the blockchain — without revealing your personal data.\n\nAge. Income. Citizenship. Credit score.\nProved. Never shown.\n\nSource: https://t.co/pcVAtPY1sh\n\n4/10",
+   "kind": "thread",
+   "refs": [
+    {
+     "type": "thread",
+     "author": "Jinx_MJ_K"
+    }
+   ],
+   "url": "https://x.com/Jinx_MJ_K/status/2048730213337772396",
+   "lang": "en",
+   "mentions": [],
+   "hashtags": [],
+   "cashtags": [],
+   "urls": [
+    "https://docs.midnight.network/blog/web3-intro-what-are-zkps"
+   ],
+   "metrics": {
+    "impressions": 25,
+    "likes": 3,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "bookmarks": 0
+   },
+   "source": "api",
+   "first_seen": "2026-11-11T05:31:20.918Z",
+   "class": {
+    "midnight": true,
+    "score": 3,
+    "confidence": "high",
+    "review": false,
+    "reasons": [
+     "midnight.network"
+    ],
+    "themes": [
+     "general"
     ],
     "local": false
    }
@@ -51084,14 +51235,14 @@
    "kind": "thread"
   },
   {
-   "id": "2121237715886972980",
-   "created_at": "2026-11-13T13:44:16.000Z",
-   "kind": "reply"
-  },
-  {
    "id": "2121237712921649398",
    "created_at": "2026-11-13T13:44:16.000Z",
    "kind": "quote"
+  },
+  {
+   "id": "2121237715886972980",
+   "created_at": "2026-11-13T13:44:16.000Z",
+   "kind": "reply"
   },
   {
    "id": "2121149962990076011",
@@ -60539,12 +60690,12 @@
    "kind": "reply"
   },
   {
-   "id": "2051283303081337323",
+   "id": "2051283306449371342",
    "created_at": "2026-05-04T12:50:25.000Z",
    "kind": "thread"
   },
   {
-   "id": "2051283306449371342",
+   "id": "2051283303081337323",
    "created_at": "2026-05-04T12:50:25.000Z",
    "kind": "thread"
   },
@@ -60554,14 +60705,14 @@
    "kind": "thread"
   },
   {
-   "id": "2051283294290067723",
-   "created_at": "2026-05-04T12:50:23.000Z",
-   "kind": "quote"
-  },
-  {
    "id": "2051283296865423534",
    "created_at": "2026-05-04T12:50:23.000Z",
    "kind": "thread"
+  },
+  {
+   "id": "2051283294290067723",
+   "created_at": "2026-05-04T12:50:23.000Z",
+   "kind": "quote"
   },
   {
    "id": "2051237795289833891",
@@ -62554,12 +62705,12 @@
    "kind": "thread"
   },
   {
-   "id": "2044755866927440289",
+   "id": "2044755870794522756",
    "created_at": "2026-04-16T12:32:43.000Z",
    "kind": "thread"
   },
   {
-   "id": "2044755870794522756",
+   "id": "2044755866927440289",
    "created_at": "2026-04-16T12:32:43.000Z",
    "kind": "thread"
   },
@@ -67714,12 +67865,12 @@
    "kind": "reply"
   },
   {
-   "id": "2032447391614566431",
+   "id": "2032447388670107837",
    "created_at": "2026-03-13T13:23:13.000Z",
    "kind": "reply"
   },
   {
-   "id": "2032447388670107837",
+   "id": "2032447391614566431",
    "created_at": "2026-03-13T13:23:13.000Z",
    "kind": "reply"
   },
@@ -68834,12 +68985,12 @@
    "kind": "thread"
   },
   {
-   "id": "2031588704276578374",
+   "id": "2031588701890060746",
    "created_at": "2026-03-11T04:31:06.000Z",
    "kind": "thread"
   },
   {
-   "id": "2031588701890060746",
+   "id": "2031588704276578374",
    "created_at": "2026-03-11T04:31:06.000Z",
    "kind": "thread"
   },
@@ -72129,12 +72280,12 @@
    "kind": "reply"
   },
   {
-   "id": "2030078376212639866",
+   "id": "2030078375277252936",
    "created_at": "2026-03-07T00:29:36.000Z",
    "kind": "reply"
   },
   {
-   "id": "2030078375277252936",
+   "id": "2030078376212639866",
    "created_at": "2026-03-07T00:29:36.000Z",
    "kind": "reply"
   },
@@ -83054,14 +83205,14 @@
    "kind": "reply"
   },
   {
-   "id": "1976592151145296314",
-   "created_at": "2025-10-10T10:14:26.000Z",
-   "kind": "reply"
-  },
-  {
    "id": "1976592149417169150",
    "created_at": "2025-10-10T10:14:26.000Z",
    "kind": "repost"
+  },
+  {
+   "id": "1976592151145296314",
+   "created_at": "2025-10-10T10:14:26.000Z",
+   "kind": "reply"
   },
   {
    "id": "1976570462965735751",
@@ -88059,14 +88210,14 @@
    "kind": "reply"
   },
   {
-   "id": "1942909157641797788",
-   "created_at": "2025-07-09T11:30:15.000Z",
-   "kind": "quote"
-  },
-  {
    "id": "1942909156605780293",
    "created_at": "2025-07-09T11:30:15.000Z",
    "kind": "repost"
+  },
+  {
+   "id": "1942909157641797788",
+   "created_at": "2025-07-09T11:30:15.000Z",
+   "kind": "quote"
   },
   {
    "id": "1942907001794699712",
@@ -99284,12 +99435,12 @@
    "kind": "reply"
   },
   {
-   "id": "1885325357483778514",
+   "id": "1885325357420806402",
    "created_at": "2025-01-31T13:52:47.000Z",
    "kind": "reply"
   },
   {
-   "id": "1885325357420806402",
+   "id": "1885325357483778514",
    "created_at": "2025-01-31T13:52:47.000Z",
    "kind": "reply"
   },
