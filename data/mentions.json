@@ -205,6 +205,10 @@
    "midnight": 0
   },
   "2026-12-30": {
+   "total": 5,
+   "midnight": 2
+  },
+  "2026-12-31": {
    "total": 2,
    "midnight": 0
   }
